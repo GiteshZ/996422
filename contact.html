@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Booking | TravelCore</title>
+    <meta name="description"
+        content="Contact TravelCore for bookings, enquiries, and transport support. We are available 24/7 for your long-distance travel needs.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">TravelCore<span style="color: var(--primary);">.</span></a>
+
+            <nav>
+                <button class="nav-toggle" aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="fleet.html">Our Fleet</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="contact.html" class="btn btn-primary" style="padding: 0.5rem 1.5rem;">Book Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="min-height: 40vh;">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">Get in Touch</span>
+                <h1>Contact <span class="text-gradient">& Booking</span></h1>
+                <p>We're here to help you plan your perfect long-distance journey.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Form Section -->
+    <section class="container" style="padding: 6rem 2rem;">
+        <div style="display: grid; grid-template-columns: 1fr 1.5fr; gap: 4rem;">
+
+            <!-- Contact Info -->
+            <div class="fade-in-up">
+                <h2>Connect <span class="text-gradient">With Us</span></h2>
+                <p>Have questions about routes, pricing, or specialized transport? Reach out via any of the channels
+                    below.</p>
+
+                <div style="display: flex; flex-direction: column; gap: 2.5rem; margin-top: 3rem;">
+                    <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
+                        <div
+                            style="width: 50px; height: 50px; background: rgba(37, 99, 235, 0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--primary);">
+                            <i class="fas fa-location-dot" style="font-size: 1.25rem;"></i>
+                        </div>
+                        <div>
+                            <h4 style="margin-bottom: 0.25rem;">Our Headquarters</h4>
+                            <p style="margin-bottom: 0;">123 TransportHub, Sector 45<br>Main City, Metro State 560001
+                            </p>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
+                        <div
+                            style="width: 50px; height: 50px; background: rgba(37, 99, 235, 0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--primary);">
+                            <i class="fas fa-phone-volume" style="font-size: 1.25rem;"></i>
+                        </div>
+                        <div>
+                            <h4 style="margin-bottom: 0.25rem;">24/7 Support</h4>
+                            <p style="margin-bottom: 0;">+91 987 654 3210<br>+91 080 1234 5678</p>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
+                        <div
+                            style="width: 50px; height: 50px; background: rgba(37, 99, 235, 0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--primary);">
+                            <i class="fas fa-envelope-open-text" style="font-size: 1.25rem;"></i>
+                        </div>
+                        <div>
+                            <h4 style="margin-bottom: 0.25rem;">Email Enquiries</h4>
+                            <p style="margin-bottom: 0;">bookings@travelcore.com<br>support@travelcore.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Socials -->
+                <div style="margin-top: 4rem;">
+                    <h4>Follow Our Journeys</h4>
+                    <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                        <a href="#" class="btn btn-outline" style="padding: 1rem;"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="btn btn-outline" style="padding: 1rem;"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="btn btn-outline" style="padding: 1rem;"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Booking/Contact Form box -->
+            <div class="booking-box fade-in-up" style="grid-template-columns: 1fr; gap: 0;">
+                <h3 style="margin-bottom: 2rem;">Send a Reservation Request</h3>
+                <form class="booking-form"
+                    onsubmit="event.preventDefault(); alert('Request sent! Our team will contact you shortly.');">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-input" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-input" placeholder="email@example.com" required>
+                        </div>
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                        <div class="form-group">
+                            <label for="service">Interested Service</label>
+                            <select id="service" class="form-input" style="background-color: #1e293b;">
+                                <option value="bus">Luxury Coach</option>
+                                <option value="car">Private Executive Car</option>
+                                <option value="stage">Stage Carriage</option>
+                                <option value="other">Special Hire</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="form-input" placeholder="+91 XXX XXX XXXX" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message & Special Requests</label>
+                        <textarea id="message" class="form-input" rows="5"
+                            placeholder="Tell us about your trip details, preferred timings, or specific vehicle requirements..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="justify-content: center; margin-top: 1rem;">
+                        Send Message <i class="fas fa-paper-plane" style="margin-left: 0.5rem;"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Placeholder Section -->
+    <section style="background: var(--dark-bg); padding: 4rem 0;">
+        <div class="container">
+            <div
+                style="width: 100%; height: 400px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 2rem; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 1rem; color: var(--slate-400);">
+                <i class="fas fa-map-marked-alt" style="font-size: 3rem;"></i>
+                <p>Interactive Map Component Loading...</p>
+                <span style="font-size: 0.8rem; opacity: 0.6;">(Demo placeholder for headquarters location)</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4 class="logo" style="margin-bottom: 1.5rem;">TravelCore.</h4>
+                    <p>India's leading long-distance transport partner. Safe. Fast. Reliable.</p>
+                </div>
+
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 0.75rem; color: var(--slate-400);">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="fleet.html">Our Fleet</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Support</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 0.75rem; color: var(--slate-400);">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Cancellation Policy</a></li>
+                        <li><a href="#">Safety Guidelines</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 TravelCore Transport Services.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
